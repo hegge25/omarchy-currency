@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "hector.currency",
+  "name": "Currency",
+  "version": "1.0.0",
+  "author": "Hector Foss",
+  "description": "Convert currencies in a launcher-style bar",
+  "kinds": [
+    "overlay"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "overlay": "Currency.qml"
+  }
+}

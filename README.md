@@ -32,6 +32,12 @@ Hyprland reloads on save. That's the whole setup.
 | `5k usd`, `2m jpy` | shorthand amounts |
 | `1,500.25` or `1.500,25` | either decimal convention |
 
+![The bar converting 100 usd to the default target currency](screenshots/default-target.png)
+
+Name a target and the answer follows as you type:
+
+![The bar converting 100 usd to euro](screenshots/explicit-target.png)
+
 - **Enter** copies the plain number (`3224.27`) and closes the bar
 - **Esc** clears the query, then closes
 - Click outside to dismiss

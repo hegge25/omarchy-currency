@@ -3,8 +3,6 @@
 A currency converter for the [Omarchy](https://omarchy.org) shell. Open a bar
 like the app launcher, type `500 usd`, get the answer. One line, nothing else.
 
-![Screenshot of the currency bar](preview.png)
-
 ## Install
 
 ```bash
